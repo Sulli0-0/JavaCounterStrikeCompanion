@@ -275,8 +275,112 @@ public class Main {
                 "images/inferno/bSite/firstBoxMollyPosition.webp")
         )));
 
-        while (true) {
+while (true) {
             System.out.println("\nCounter-Strike Companion");
+            System.out.println("0. EXIT");
+            System.out.println("1. Mirage");
+            System.out.println("2. Dust II");
+            System.out.println("3. Cache");
+            System.out.println("4. Inferno");
+            System.out.print("Make Choice: ");
+
+            String choice = scanner.nextLine();
+
+            switch (choice) {
+                case "0":
+                    scanner.close();
+                    return;
+                case "1":
+                    selectSite(scanner, maps.get(2)); 
+                    break;
+                case "2":
+                    selectSite(scanner, maps.get(0)); 
+                    break;
+                case "3":
+                    selectSite(scanner, maps.get(1)); 
+                    break;
+                case "4":
+                    selectSite(scanner, maps.get(3)); 
+                    break;
+                default:
+                    System.out.println("Invalid Selection");
+            }
+        }
+    }
+
+    public static void selectSite(Scanner scanner, Map map){
+        while (true){
+            System.out.println("\n" + map.getName()); 
+            System.out.println("0. Back");
+            System.out.println("1. A Site");
+            System.out.println("2. B Site");
+            System.out.print("Make Choice: ");
+
+            String choice = scanner.nextLine();
+
+            switch (choice) {
+                case "0":
+                    return;
+                case "1":
+                    selectUtil(scanner, map, "A"); 
+                    break;
+                case "2":
+                    selectUtil(scanner, map, "B"); 
+                    break;
+                default:
+                    System.out.println("Invalid Selection");
+            }
+        }
+    }
+
+    public static void selectUtil(Scanner scanner, Map map, String site){
+
+        List<Utility> utilities = new ArrayList<>();
+
+        for (Utility util : map.getUtilities()){
+            if (util.getSite().equals(site)){
+                utilities.add(util);
+            }
+        }
+
+        while (true){
+            System.out.println("\n" + map.getName() + " - " + site + " Site");
+            System.out.println("0. Back");
+
+            for (int i = 0; i < utilities.size(); i++){
+                System.out.println((i + 1) + ". " + utilities.get(i).getName());
+            }
+
+            System.out.print("Make Choice: ");
+
+            String choice = scanner.nextLine();
+
+            switch (choice) {
+                case "0":
+                    return;
+                case "1":
+                case "2":
+                case "3":
+                case "4":
+                case "5":
+
+                    int index = Integer.parseInt(choice) - 1;
+
+                    if (index < utilities.size()){
+                        Utility util = utilities.get(index);
+                        System.out.println("\n" + util.getName());
+                        System.out.println(util.getDescription());
+                        openImage(util.getAim());
+                        openImage(util.getPosition());
+                    }
+                    else {
+                        System.out.println("Invalid Selection");
+                    }
+                    break;
+
+                default:
+                    System.out.println("Invalid Selection");
+            }
         }
     }
 }
