@@ -1,0 +1,5 @@
+2. CT Smoke
+Blocks the view from CT Spawn so Ts can cross from Long to A.
+
+ctDustAim.webp
+ctDustPosition.webp

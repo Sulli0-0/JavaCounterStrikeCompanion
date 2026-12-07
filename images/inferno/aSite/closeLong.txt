@@ -1,0 +1,6 @@
+2. Close Long Smoke
+Blocks the close Long angle so Ts can push Short toward A.
+Throw: Step forward and jump throw.
+
+closeLongAim.webp
+closeLongPosition.webp

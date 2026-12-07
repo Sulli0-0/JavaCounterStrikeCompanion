@@ -1,0 +1,6 @@
+1. Banana Pop Flash
+FLAG: This flash is set up at the B-site fountain, so its use for an attacking Banana push is unclear.
+Throw: Jump throw.
+
+bananaPopAim.webp
+bananaPopPosition.webp

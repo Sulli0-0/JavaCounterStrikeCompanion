@@ -1,0 +1,6 @@
+4. Dark Molotov
+Burns Dark to force defenders out of the back corner of B.
+Throw: Jump throw.
+
+darkAim.webp
+darkPosition.webp

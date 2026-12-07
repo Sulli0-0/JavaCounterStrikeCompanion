@@ -1,0 +1,6 @@
+1. Car Molotov
+Burns A Car to force defenders out before Ts cross from Long.
+Throw: Jump throw.
+
+carMollyAim.webp
+carMollyPosition.webp

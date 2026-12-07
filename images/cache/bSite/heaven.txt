@@ -1,0 +1,6 @@
+3. Heaven Smoke
+Blocks the view from Heaven so Ts can cross onto B.
+Throw: Crouch jump throw.
+
+heavenAim.webp
+heavenPostion.webp

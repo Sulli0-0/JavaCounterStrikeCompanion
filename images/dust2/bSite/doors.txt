@@ -1,0 +1,6 @@
+4. B Doors Smoke
+Blocks the view through B Doors so Ts can take the site with cover from Mid.
+Throw: Jump throw.
+
+doorsAim.webp
+doorsPosition.webp

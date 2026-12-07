@@ -1,0 +1,6 @@
+1. CT Smoke
+Blocks the CT approach so Ts can enter B without being seen from CT.
+Throw: Jump throw.
+
+ctCacheAim.webp
+ctCachePosition.webp

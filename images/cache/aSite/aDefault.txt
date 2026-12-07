@@ -1,0 +1,6 @@
+1. A Site Default Smoke
+Smokes Default to help Ts move into A and plant.
+Throw: Jump throw.
+
+aDefaultAim.webp
+aDefaultPosition.webp

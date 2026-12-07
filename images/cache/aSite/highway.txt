@@ -1,0 +1,6 @@
+3. Highway Smoke
+Blocks the view from Highway so Ts can enter A without being seen from Mid.
+Throw: Jump throw.
+
+highwayAim.webp
+highwayPosition.webp

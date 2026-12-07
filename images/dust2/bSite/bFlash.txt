@@ -1,0 +1,6 @@
+1. B Flash
+Blinds defenders on B so Ts can swing out of Upper Tunnels.
+Throw: Jump throw.
+
+bFlashAim.webp
+bFlashPosition.webp

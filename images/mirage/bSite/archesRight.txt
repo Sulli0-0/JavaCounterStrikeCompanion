@@ -1,0 +1,5 @@
+2. Arches Smoke Right
+Blocks the right Catwalk arch so Ts can enter B with one fewer angle to clear.
+
+archesRightAim.webp
+archesRightPosition.webp

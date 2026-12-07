@@ -1,0 +1,6 @@
+3. Long Smoke
+Blocks a sightline at Long so Ts can take control of the A approach.
+Throw: Jump throw.
+
+longAim.webp
+longPosition.webp

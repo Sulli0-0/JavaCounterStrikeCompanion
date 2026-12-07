@@ -1,0 +1,6 @@
+2. Coffins Smoke
+Blocks the Coffins angle so Ts can cross onto B.
+Throw: Step forward and jump throw.
+
+coffinAim.webp
+coffinPosition.webp

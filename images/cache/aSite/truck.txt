@@ -1,0 +1,5 @@
+5. Truck Smoke
+Blocks the Truck angle so Ts can move onto A with cover.
+
+truckAim.webp
+truckPosition.webp

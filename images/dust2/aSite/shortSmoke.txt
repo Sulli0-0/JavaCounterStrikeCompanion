@@ -1,0 +1,5 @@
+5. A Short Smoke for Short Push
+Blocks a sightline on Short so Ts can move up Catwalk toward A.
+
+shortSmokeAim.webp
+shortSmokePosition.webp

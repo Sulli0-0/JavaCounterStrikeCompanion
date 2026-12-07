@@ -1,0 +1,6 @@
+4. Kitchen Main Smoke
+Blocks the Market Door sightline so Ts can take B with cover.
+Throw: Jump throw.
+
+kitchenAim.webp
+kitchenPosition.webp

@@ -1,0 +1,6 @@
+3. B Car Smoke
+Blocks vision from B Car so Ts can enter without being seen from that corner.
+Throw: Jump throw.
+
+carSmokeAim.webp
+carSmokePosition.webp

@@ -1,0 +1,6 @@
+4. Headshot Smoke
+Blocks the Headshot angle so Ts can enter B with one fewer position to clear.
+Throw: Jump throw.
+
+hsAim.webp
+hsPosition.webp

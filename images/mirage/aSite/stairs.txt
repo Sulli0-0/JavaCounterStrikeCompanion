@@ -1,0 +1,6 @@
+5. Stairs Smoke
+Blocks vision from Stairs so Ts can enter A from Ramp or Palace.
+Throw: Jump throw.
+
+stairsAim.webp
+stairsPosition.webp

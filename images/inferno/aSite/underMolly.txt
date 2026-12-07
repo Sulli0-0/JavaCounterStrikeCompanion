@@ -1,0 +1,6 @@
+5. Under Balcony Molotov
+Burns Under Balcony to flush out defenders hiding below Apartments.
+Throw: Jump throw.
+
+underMollyAim.webp
+underMollyPosition.webp

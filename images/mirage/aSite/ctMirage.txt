@@ -1,0 +1,6 @@
+2. CT Smoke
+Blocks the view from Ticket and CT Spawn so Ts can cross onto A.
+Throw: Jump throw.
+
+ctMirageAim.webp
+ctMiragePosition.webp

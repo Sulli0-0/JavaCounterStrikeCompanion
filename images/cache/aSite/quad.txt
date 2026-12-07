@@ -1,0 +1,6 @@
+4. Quad Smoke
+Blocks vision from Quad so Ts can cross onto A.
+Throw: Jump throw.
+
+quadAim.webp
+quadPostion.webp

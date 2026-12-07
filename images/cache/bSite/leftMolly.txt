@@ -1,0 +1,6 @@
+5. B Site Left Molotov
+Burns the left side of B to force defenders out of cover as Ts enter.
+Throw: Jump throw.
+
+leftMollyAim.webp
+leftMollyPosition.webp

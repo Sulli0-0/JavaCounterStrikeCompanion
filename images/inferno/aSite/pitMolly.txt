@@ -1,0 +1,6 @@
+4. Pit Molotov
+Burns Pit to force defenders out as Ts enter A.
+Throw: Step forward and jump throw.
+
+pitMollyAim.webp
+pitMollyPosition.webp

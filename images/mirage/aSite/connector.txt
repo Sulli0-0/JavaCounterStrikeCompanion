@@ -1,0 +1,6 @@
+1. Deep Connector Smoke
+Blocks vision from deep Connector so Ts can cross onto A.
+Throw: Jump throw.
+
+connectorAim.webp
+connectorPosition.webp

@@ -1,0 +1,5 @@
+3. Jungle Smoke
+Blocks the Jungle sightline so Ts can enter A from Ramp.
+
+jungleAim.webp
+junglePosition.webp

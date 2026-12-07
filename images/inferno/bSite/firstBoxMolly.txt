@@ -1,0 +1,5 @@
+5. First Box Molotov
+Burns First Box to flush out defenders near the B entrance.
+
+firstBoxMollyAim.webp
+firstBoxMollyPosition.webp

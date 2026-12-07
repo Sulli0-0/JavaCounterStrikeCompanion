@@ -1,0 +1,5 @@
+3. CT Smoke (Giant)
+Blocks the CT Spawn sightline so Ts can enter B from Banana.
+
+ctInfernoAim.webp
+ctInfernoPosition.webp

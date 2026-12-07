@@ -1,0 +1,6 @@
+1. Arches Smoke Left
+Blocks the left Catwalk arch so Ts can enter B with one fewer angle to clear.
+Throw: Jump throw.
+
+archesLeftAim.webp
+archesLeftPosition.webp

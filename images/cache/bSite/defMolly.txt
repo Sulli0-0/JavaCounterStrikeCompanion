@@ -1,0 +1,6 @@
+2. B Default Molotov
+Burns Default to force defenders out of cover before Ts plant on B.
+Throw: Step forward and jump throw.
+
+defMollyAim.webp
+defMollyPostion.webp

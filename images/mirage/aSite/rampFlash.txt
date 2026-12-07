@@ -1,0 +1,5 @@
+4. T Flash over ramp
+Blinds defenders watching A Ramp so Ts can swing onto the site.
+
+rampFlashAim.webp
+rampFlashPosition.webp

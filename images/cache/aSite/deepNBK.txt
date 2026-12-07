@@ -1,0 +1,6 @@
+2. Deep NBK Smoke From T
+Blocks vision from deep NBK so Ts can enter A with one fewer angle to clear.
+Throw: Jump throw.
+
+deepNBKAim.webp
+deepNBKPosition.webp

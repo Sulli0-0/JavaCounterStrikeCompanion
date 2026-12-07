@@ -1,0 +1,5 @@
+2. B Plat Smoke
+Blocks vision from Back Platform so Ts can enter B from Tunnels.
+
+bPlatAim.webp
+bPlatPosition.webp

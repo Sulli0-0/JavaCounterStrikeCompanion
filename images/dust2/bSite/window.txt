@@ -1,0 +1,6 @@
+5. B Window Smoke
+Blocks the view through B Window so Ts can take the site with cover from Mid.
+Throw: Jump throw.
+
+windowAim.webp
+windowPosition.webp

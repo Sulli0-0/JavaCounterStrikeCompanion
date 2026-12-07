@@ -3,12 +3,16 @@ package app;
 public class Utility {
     private String name;
     private String description;
-    private String imgPath;
+    private String site;
+    private String aim;
+    private String position;
 
-    public Utility(String name, String description, String imgPath) {
+    public Utility(String name, String description, String site, String aim, String position) {
         this.name = name;
         this.description = description;
-        this.imgPath = imgPath;
+        this.site = site;
+        this.aim = aim;
+        this.position = position;
     }
 
     public String getName() {
@@ -19,7 +23,15 @@ public class Utility {
         return description;
     }
 
-    public String getImgPath() {
-        return imgPath;
+    public String getSite() {
+        return site;
+    }
+
+    public String getAim() {
+        return aim;
+    }
+
+    public String getPosition() {
+        return position;
     }
 }

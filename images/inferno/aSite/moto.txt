@@ -1,0 +1,5 @@
+3. Moto Smoke
+Blocks vision from Moto so Ts can cross onto A with cover from Arch.
+
+motoAim.webp
+motoPosition.webp
