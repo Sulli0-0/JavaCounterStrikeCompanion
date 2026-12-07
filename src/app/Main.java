@@ -3,8 +3,22 @@ package app;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
+import java.awt.Desktop;
+import java.io.File;
+import java.io.IOException;
 
 public class Main {
+    public static void openImage(String img) {
+        try {
+            File imgFile = new File(img);
+            Desktop desktop = Desktop.getDesktop();
+            desktop.open(imgFile);
+        } catch (IOException e) {
+            System.out.println("Could not open image: " + img);
+            e.printStackTrace();
+        }
+    }
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         List<Map> maps = new ArrayList<>();
